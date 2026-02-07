@@ -1,0 +1,40 @@
+.container{
+    width: 70%;
+    background-color: pink;
+    padding: 30px;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+body{
+    background-color: pink;
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-content: center;
+}
+
+#main-gif{
+    margin: 30px;
+    width: 40%;
+    border-radius: 10%;
+    margin-bottom: 20px;
+}
+
+button{
+    color:white;
+    border-radius: 5%;
+    padding: 10px;
+}
+
+.yes-button{
+    background-color: rgb(35, 235, 35);
+    border-color: rgb(35, 235, 35);
+}
+
+.no-button{
+    background-color: rgb(235, 52, 35);
+    border-color: rgb(235, 52, 35);
+}
